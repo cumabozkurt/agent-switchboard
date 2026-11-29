@@ -2352,12 +2352,6 @@
     "context": 262144
   },
   {
-    "id": "moonshotai/kimi-k2",
-    "name": "MoonshotAI: Kimi K2 0711",
-    "created": 1752263252,
-    "context": 131072
-  },
-  {
     "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
     "name": "Venice: Uncensored",
     "created": 1752094966,
