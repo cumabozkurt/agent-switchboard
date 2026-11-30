@@ -990,12 +990,6 @@
     "context": 131072
   },
   {
-    "id": "inclusionai/ling-3.0-tiny",
-    "name": "inclusionAI: Ling 3.0 Tiny",
-    "created": 1786034890,
-    "context": 262144
-  },
-  {
     "id": "meta/muse-spark-1.2",
     "name": "Meta: Muse Spark 1.2",
     "created": 1785959287,
@@ -1248,12 +1242,6 @@
     "context": 131072
   },
   {
-    "id": "z-ai/glm-5.2:batch",
-    "name": "Z.ai: GLM 5.2 (batch)",
-    "created": 1781631930,
-    "context": 1048576
-  },
-  {
     "id": "z-ai/glm-5.2",
     "name": "Z.ai: GLM 5.2",
     "created": 1781631930,
@@ -1288,12 +1276,6 @@
     "name": "Anthropic: Claude Fable 5",
     "created": 1781007515,
     "context": 1000000
-  },
-  {
-    "id": "nvidia/nemotron-3.5-content-safety",
-    "name": "NVIDIA: Nemotron 3.5 Content Safety",
-    "created": 1780581864,
-    "context": 131072
   },
   {
     "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
