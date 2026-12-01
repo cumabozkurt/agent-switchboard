@@ -144,12 +144,6 @@
     "context": null
   },
   {
-    "id": "kimi-k2.7-code",
-    "name": "Kimi K2.7 Code",
-    "created": 0,
-    "context": null
-  },
-  {
     "id": "jev-1.14",
     "name": "Jev 1.14",
     "created": 0,
@@ -650,12 +644,6 @@
   {
     "id": "bge-m3",
     "name": "BGE M3",
-    "created": 0,
-    "context": null
-  },
-  {
-    "id": "beam-free",
-    "name": "Beam Free",
     "created": 0,
     "context": null
   }
