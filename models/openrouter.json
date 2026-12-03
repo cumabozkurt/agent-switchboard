@@ -1,9 +1,27 @@
 [
   {
+    "id": "~recursive/flint-latest:free",
+    "name": "Recursive: Flint Latest (free)",
+    "created": 1796252847,
+    "context": 262144
+  },
+  {
+    "id": "recursive/flint-v1.1:free",
+    "name": "Recursive: Flint 1.1 (free)",
+    "created": 1796248465,
+    "context": 262144
+  },
+  {
+    "id": "z-ai/glm-5.4",
+    "name": "Z.ai: GLM 5.4",
+    "created": 1796186836,
+    "context": 1048576
+  },
+  {
     "id": "amazon/ergo-1.0",
     "name": "Amazon Ergo",
     "created": 1796147413,
-    "context": 1048568
+    "context": 1048576
   },
   {
     "id": "scaledown/toolcall:free",
@@ -160,12 +178,6 @@
     "name": "Qwen: Qwen4 Max",
     "created": 1794795526,
     "context": 1000000
-  },
-  {
-    "id": "inclusionai/ling-3.2-flash",
-    "name": "inclusionAI: Ling 3.2 Flash",
-    "created": 1794591958,
-    "context": 1048576
   },
   {
     "id": "google/gemini-4-hydrogen:batch",
@@ -336,15 +348,15 @@
     "context": 1048576
   },
   {
-    "id": "recursive/flint-v1.0:free",
-    "name": "Recursive: Flint (free)",
-    "created": 1792622765,
-    "context": 262144
-  },
-  {
     "id": "minimax/minimax-m3.1-flash",
     "name": "MiniMax: MiniMax M3.1 Flash",
     "created": 1792379569,
+    "context": 1048576
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+    "created": 1792225624,
     "context": 1048576
   },
   {
@@ -684,6 +696,12 @@
     "context": 1048576
   },
   {
+    "id": "~deepseek/deepseek-flash-latest:tee",
+    "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+    "created": 1789399150,
+    "context": 1048576
+  },
+  {
     "id": "~deepseek/deepseek-flash-latest",
     "name": "DeepSeek: DeepSeek Flash Latest",
     "created": 1789399150,
@@ -840,6 +858,12 @@
     "context": 1048576
   },
   {
+    "id": "~z-ai/glm-flash-latest:tee",
+    "name": "Z.ai: GLM Flash Latest (TEE)",
+    "created": 1787817633,
+    "context": 1048576
+  },
+  {
     "id": "~z-ai/glm-flash-latest",
     "name": "Z.ai: GLM Flash Latest",
     "created": 1787817633,
@@ -850,6 +874,12 @@
     "name": "Qwen: Qwen3.8 Flash",
     "created": 1787773060,
     "context": 1000000
+  },
+  {
+    "id": "z-ai/glm-5.3-flash:tee",
+    "name": "Z.ai: GLM 5.3 Flash (TEE)",
+    "created": 1787752741,
+    "context": 1048576
   },
   {
     "id": "z-ai/glm-5.3-flash:batch",
@@ -1881,7 +1911,7 @@
     "id": "z-ai/glm-4.7",
     "name": "Z.ai: GLM 4.7",
     "created": 1766378014,
-    "context": 204800
+    "context": 202752
   },
   {
     "id": "google/gemini-3-flash-preview:batch",
@@ -2178,12 +2208,6 @@
     "context": 262144
   },
   {
-    "id": "moonshotai/kimi-k2-0905",
-    "name": "MoonshotAI: Kimi K2 0905",
-    "created": 1757021147,
-    "context": 262144
-  },
-  {
     "id": "nousresearch/hermes-4-405b",
     "name": "Nous: Hermes 4 405B",
     "created": 1756235463,
@@ -2430,12 +2454,6 @@
     "context": 200000
   },
   {
-    "id": "openai/o4-mini:batch",
-    "name": "OpenAI: o4 Mini (batch)",
-    "created": 1744820942,
-    "context": 200000
-  },
-  {
     "id": "openai/gpt-4.1:batch",
     "name": "OpenAI: GPT-4.1 (batch)",
     "created": 1744651385,
@@ -2457,12 +2475,6 @@
     "id": "openai/gpt-4.1-mini",
     "name": "OpenAI: GPT-4.1 Mini",
     "created": 1744651381,
-    "context": 1047576
-  },
-  {
-    "id": "openai/gpt-4.1-nano:batch",
-    "name": "OpenAI: GPT-4.1 Nano (batch)",
-    "created": 1744651369,
     "context": 1047576
   },
   {
@@ -2572,12 +2584,6 @@
     "name": "Qwen: Qwen-Plus",
     "created": 1738409840,
     "context": 1000000
-  },
-  {
-    "id": "openai/o3-mini:batch",
-    "name": "OpenAI: o3 Mini (batch)",
-    "created": 1738351721,
-    "context": 200000
   },
   {
     "id": "mistralai/mistral-small-24b-instruct-2501",
@@ -2764,12 +2770,6 @@
     "name": "Mistral: Mixtral 8x22B Instruct",
     "created": 1713312000,
     "context": 65536
-  },
-  {
-    "id": "openai/gpt-4-turbo:batch",
-    "name": "OpenAI: GPT-4 Turbo (batch)",
-    "created": 1712620800,
-    "context": 128000
   },
   {
     "id": "mistralai/mistral-large",
