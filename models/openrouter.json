@@ -1,5 +1,11 @@
 [
   {
+    "id": "minimax/minimax-m4",
+    "name": "MiniMax: MiniMax M4",
+    "created": 1796311489,
+    "context": 1000000
+  },
+  {
     "id": "~recursive/flint-latest:free",
     "name": "Recursive: Flint Latest (free)",
     "created": 1796252847,
@@ -57,7 +63,7 @@
     "id": "stepfun/step-5",
     "name": "StepFun: Step 5",
     "created": 1796019325,
-    "context": 1000000
+    "context": 1048576
   },
   {
     "id": "inclusionai/lingsante-3.1-air-vl",
@@ -79,7 +85,7 @@
   },
   {
     "id": "upstage/solar-mini-4-5",
-    "name": "Upstage: Solar Mini 4.5 (Preview)",
+    "name": "Upstage: Solar Mini 4.5",
     "created": 1795562304,
     "context": 524288
   },
@@ -285,7 +291,7 @@
     "id": "ricursiveai/ripple-65b-preview",
     "name": "Ricursive: Ripple 65B Preview",
     "created": 1793818990,
-    "context": 1048576
+    "context": 131072
   },
   {
     "id": "tencent/hy4",
@@ -303,6 +309,12 @@
     "id": "z-ai/glm-5.3-flashx-legal",
     "name": "Z.ai: GLM 5.3 FlashX Legal",
     "created": 1793626154,
+    "context": 1048576
+  },
+  {
+    "id": "particle-ai/particle-1:free",
+    "name": "Particle AI: Particle-1 (free)",
+    "created": 1793207893,
     "context": 1048576
   },
   {
@@ -450,12 +462,6 @@
     "context": 1048576
   },
   {
-    "id": "stepfun/step-5-preview",
-    "name": "StepFun: Step 5 Preview",
-    "created": 1791462849,
-    "context": 262144
-  },
-  {
     "id": "anthropic/claude-haiku-5.5:batch",
     "name": "Anthropic: Claude Haiku 5.5 (batch)",
     "created": 1791397883,
@@ -562,12 +568,6 @@
     "name": "AionLabs: Aion 3.5",
     "created": 1790170961,
     "context": 262144
-  },
-  {
-    "id": "upstage/solar-mini4",
-    "name": "Upstage: Solar Mini 4",
-    "created": 1790160358,
-    "context": 524288
   },
   {
     "id": "cohere/command-a-plus",
@@ -1005,7 +1005,7 @@
     "id": "nvidia/nemotron-3.5-lightning",
     "name": "NVIDIA: Nemotron 3.5 Lightning",
     "created": 1786452751,
-    "context": 1048576
+    "context": 262144
   },
   {
     "id": "sakana/sakana-namazu",
@@ -2362,12 +2362,6 @@
     "name": "Venice: Uncensored",
     "created": 1752094966,
     "context": 128000
-  },
-  {
-    "id": "tngtech/deepseek-r1t2-chimera",
-    "name": "TNG: DeepSeek R1T2 Chimera",
-    "created": 1751986985,
-    "context": 131072
   },
   {
     "id": "morph/morph-v3-large:batch",
