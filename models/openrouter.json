@@ -1,5 +1,17 @@
 [
   {
+    "id": "stealth/tinsel-alpha",
+    "name": "Tinsel Alpha",
+    "created": 1796352012,
+    "context": 1048576
+  },
+  {
+    "id": "qwen/qwen4-35b-a3b",
+    "name": "Qwen: Qwen4 35B A3B",
+    "created": 1796350868,
+    "context": 1048576
+  },
+  {
     "id": "minimax/minimax-m4",
     "name": "MiniMax: MiniMax M4",
     "created": 1796311489,
@@ -88,12 +100,6 @@
     "name": "Upstage: Solar Mini 4.5",
     "created": 1795562304,
     "context": 524288
-  },
-  {
-    "id": "xiaomi/mimo-v2.6-flash-mopd",
-    "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
-    "created": 1795456634,
-    "context": 1048576
   },
   {
     "id": "thinkingmachines/inkling-2-mini",
@@ -246,6 +252,12 @@
     "context": 1048576
   },
   {
+    "id": "anthropic/claude-mythos-5.2",
+    "name": "Anthropic: Claude Mythos 5.2",
+    "created": 1794189415,
+    "context": 1000000
+  },
+  {
     "id": "liquid/lfm-3-1.7b:free",
     "name": "LiquidAI: LFM3-1.7B (free)",
     "created": 1794009477,
@@ -310,6 +322,24 @@
     "name": "Z.ai: GLM 5.3 FlashX Legal",
     "created": 1793626154,
     "context": 1048576
+  },
+  {
+    "id": "openai/gpt-5.6-cyber",
+    "name": "OpenAI: GPT-5.6 Cyber",
+    "created": 1793287256,
+    "context": 400000
+  },
+  {
+    "id": "anthropic/claude-mythos-5",
+    "name": "Anthropic: Claude Mythos 5",
+    "created": 1793287254,
+    "context": 1000000
+  },
+  {
+    "id": "anthropic/claude-mythos-5.1",
+    "name": "Anthropic: Claude Mythos 5.1",
+    "created": 1793287252,
+    "context": 1000000
   },
   {
     "id": "particle-ai/particle-1:free",
@@ -2364,6 +2394,12 @@
     "context": 128000
   },
   {
+    "id": "tngtech/deepseek-r1t2-chimera",
+    "name": "TNG: DeepSeek R1T2 Chimera",
+    "created": 1751986985,
+    "context": 131072
+  },
+  {
     "id": "morph/morph-v3-large:batch",
     "name": "Morph: Morph V3 Large (batch)",
     "created": 1751910858,
@@ -2658,12 +2694,6 @@
     "context": 1024000
   },
   {
-    "id": "anthracite-org/magnum-v4-72b",
-    "name": "Magnum v4 72B",
-    "created": 1729555200,
-    "context": 32768
-  },
-  {
     "id": "meta-llama/llama-3.2-3b-instruct",
     "name": "Meta: Llama 3.2 3B Instruct",
     "created": 1727222400,
@@ -2784,22 +2814,10 @@
     "context": 16385
   },
   {
-    "id": "mancer/weaver",
-    "name": "Mancer: Weaver (alpha)",
-    "created": 1690934400,
-    "context": 8000
-  },
-  {
-    "id": "undi95/remm-slerp-l2-13b",
-    "name": "ReMM SLERP 13B",
-    "created": 1689984000,
-    "context": 6144
-  },
-  {
     "id": "gryphe/mythomax-l2-13b",
     "name": "MythoMax 13B",
     "created": 1688256000,
-    "context": 8192
+    "context": 4096
   },
   {
     "id": "openai/gpt-4",
