@@ -102,6 +102,12 @@
     "context": 524288
   },
   {
+    "id": "xiaomi/mimo-v2.6-flash-mopd",
+    "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+    "created": 1795456634,
+    "context": 1048576
+  },
+  {
     "id": "thinkingmachines/inkling-2-mini",
     "name": "Thinking Machines: Inkling 2 Mini",
     "created": 1795227585,
@@ -1992,12 +1998,6 @@
     "context": 400000
   },
   {
-    "id": "mistralai/devstral-2512",
-    "name": "Mistral: Devstral 2 2512",
-    "created": 1765285419,
-    "context": 262144
-  },
-  {
     "id": "relace/relace-search",
     "name": "Relace: Relace Search",
     "created": 1765213560,
@@ -2592,12 +2592,6 @@
     "context": 128000
   },
   {
-    "id": "mistralai/mistral-saba",
-    "name": "Mistral: Saba",
-    "created": 1739803239,
-    "context": 32768
-  },
-  {
     "id": "aion-labs/aion-rp-llama-3.1-8b",
     "name": "AionLabs: Aion-RP 1.0 (8B)",
     "created": 1738696718,
@@ -2674,12 +2668,6 @@
     "name": "OpenAI: GPT-4o (2024-11-20)",
     "created": 1732127594,
     "context": 128000
-  },
-  {
-    "id": "mistralai/mistral-large-2407",
-    "name": "Mistral Large 2407",
-    "created": 1731978415,
-    "context": 131072
   },
   {
     "id": "qwen/qwen-2.5-coder-32b-instruct",
@@ -2790,39 +2778,9 @@
     "context": 128000
   },
   {
-    "id": "mistralai/mixtral-8x22b-instruct",
-    "name": "Mistral: Mixtral 8x22B Instruct",
-    "created": 1713312000,
-    "context": 65536
-  },
-  {
-    "id": "mistralai/mistral-large",
-    "name": "Mistral Large",
-    "created": 1708905600,
-    "context": 128000
-  },
-  {
-    "id": "openai/gpt-3.5-turbo-0613",
-    "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-    "created": 1706140800,
-    "context": 4095
-  },
-  {
-    "id": "openai/gpt-3.5-turbo-16k",
-    "name": "OpenAI: GPT-3.5 Turbo 16k",
-    "created": 1693180800,
-    "context": 16385
-  },
-  {
     "id": "gryphe/mythomax-l2-13b",
     "name": "MythoMax 13B",
     "created": 1688256000,
     "context": 4096
-  },
-  {
-    "id": "openai/gpt-4",
-    "name": "OpenAI: GPT-4",
-    "created": 1685232000,
-    "context": 8191
   }
 ]
