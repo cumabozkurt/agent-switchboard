@@ -522,6 +522,12 @@
     "context": null
   },
   {
+    "id": "deepseek-v4.1-flash-ultra-fast",
+    "name": "DeepSeek V4.1 Flash Ultra Fast",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "deepseek-v4.1-flash-free",
     "name": "DeepSeek V4.1 Flash Free",
     "created": 0,

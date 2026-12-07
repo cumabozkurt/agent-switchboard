@@ -210,8 +210,8 @@
     "context": 1048576
   },
   {
-    "id": "baidu/ernie-5.5-flash-preview:free",
-    "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+    "id": "baidu/ernie-5.5-flash-preview",
+    "name": "Baidu: ERNIE-5.5-Flash-Preview",
     "created": 1794333533,
     "context": 1024000
   },
