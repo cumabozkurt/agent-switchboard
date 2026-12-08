@@ -582,12 +582,6 @@
     "context": null
   },
   {
-    "id": "claude-sonnet-4-5",
-    "name": "Claude Sonnet 4.5",
-    "created": 0,
-    "context": null
-  },
-  {
     "id": "claude-opus-5-5",
     "name": "Claude Opus 5.5",
     "created": 0,
@@ -662,6 +656,12 @@
   {
     "id": "bge-m3",
     "name": "BGE M3",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "amazon-ergo-1.0",
+    "name": "Amazon Ergo 1.0",
     "created": 0,
     "context": null
   }
