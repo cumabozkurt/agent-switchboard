@@ -12,8 +12,14 @@
     "context": null
   },
   {
-    "id": "tinsel-alpha-free",
-    "name": "Tinsel Alpha Free",
+    "id": "veo-3.1-fast",
+    "name": "Veo 3.1 Fast",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "veo-3.1",
+    "name": "Veo 3.1",
     "created": 0,
     "context": null
   },
@@ -36,8 +42,26 @@
     "context": null
   },
   {
+    "id": "seedance-2.5-flash",
+    "name": "Seedance 2.5 Flash",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "seedance-2.5",
+    "name": "Seedance 2.5",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "seaglass-alpha-free",
     "name": "Seaglass Alpha Free",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "qwen3.8-omni-flash",
+    "name": "Qwen3.8 Omni Flash",
     "created": 0,
     "context": null
   },
@@ -98,6 +122,12 @@
   {
     "id": "muse-spark-1.2",
     "name": "Muse Spark 1.2",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "muse-ember-1.1-free",
+    "name": "Muse Ember 1.1 Free",
     "created": 0,
     "context": null
   },
