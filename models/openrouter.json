@@ -225,7 +225,7 @@
     "id": "inclusionai/ling-3.2-flash",
     "name": "inclusionAI: Ling 3.2 Flash",
     "created": 1794591958,
-    "context": 262144
+    "context": 1048576
   },
   {
     "id": "google/gemini-4-hydrogen:batch",
@@ -376,12 +376,6 @@
     "name": "Anthropic: Claude Mythos 5.1",
     "created": 1793287252,
     "context": 1000000
-  },
-  {
-    "id": "particle-ai/particle-1:free",
-    "name": "Particle AI: Particle-1 (free)",
-    "created": 1793207893,
-    "context": 1048576
   },
   {
     "id": "particle-ai/particle-1",
