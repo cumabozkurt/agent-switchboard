@@ -1,5 +1,17 @@
 [
   {
+    "id": "openai/gpt-6.3-astra:batch",
+    "name": "OpenAI: GPT-6.3 Astra (batch)",
+    "created": 1796996550,
+    "context": 1050000
+  },
+  {
+    "id": "openai/gpt-6.3-astra",
+    "name": "OpenAI: GPT-6.3 Astra",
+    "created": 1796996550,
+    "context": 1050000
+  },
+  {
     "id": "google/gemini-nano-banana-3",
     "name": "Google: Nano Banana 3",
     "created": 1796749366,
@@ -225,7 +237,7 @@
     "id": "inclusionai/ling-3.2-flash",
     "name": "inclusionAI: Ling 3.2 Flash",
     "created": 1794591958,
-    "context": 1048576
+    "context": 262144
   },
   {
     "id": "google/gemini-4-hydrogen:batch",
@@ -1308,12 +1320,6 @@
     "context": 131072
   },
   {
-    "id": "tencent/hy3",
-    "name": "Tencent: Hy3",
-    "created": 1783344048,
-    "context": 262144
-  },
-  {
     "id": "anthropic/claude-sonnet-5:batch",
     "name": "Anthropic: Claude Sonnet 5 (batch)",
     "created": 1782843083,
@@ -2214,12 +2220,6 @@
     "context": 262144
   },
   {
-    "id": "openai/gpt-5-image",
-    "name": "OpenAI: GPT-5 Image",
-    "created": 1760447986,
-    "context": 400000
-  },
-  {
     "id": "google/gemini-2.5-flash-image",
     "name": "Google: Nano Banana (Gemini 2.5 Flash Image)",
     "created": 1759870431,
@@ -2230,18 +2230,6 @@
     "name": "Qwen: Qwen3 VL 30B A3B Instruct",
     "created": 1759794476,
     "context": 262144
-  },
-  {
-    "id": "openai/gpt-5-pro:batch",
-    "name": "OpenAI: GPT-5 Pro (batch)",
-    "created": 1759776663,
-    "context": 400000
-  },
-  {
-    "id": "openai/gpt-5-pro",
-    "name": "OpenAI: GPT-5 Pro",
-    "created": 1759776663,
-    "context": 400000
   },
   {
     "id": "z-ai/glm-4.6",
@@ -2316,33 +2304,15 @@
     "context": 65536
   },
   {
-    "id": "openai/gpt-5:batch",
-    "name": "OpenAI: GPT-5 (batch)",
-    "created": 1754587413,
-    "context": 400000
-  },
-  {
     "id": "openai/gpt-5",
     "name": "OpenAI: GPT-5",
     "created": 1754587413,
     "context": 400000
   },
   {
-    "id": "openai/gpt-5-mini:batch",
-    "name": "OpenAI: GPT-5 Mini (batch)",
-    "created": 1754587407,
-    "context": 400000
-  },
-  {
     "id": "openai/gpt-5-mini",
     "name": "OpenAI: GPT-5 Mini",
     "created": 1754587407,
-    "context": 400000
-  },
-  {
-    "id": "openai/gpt-5-nano:batch",
-    "name": "OpenAI: GPT-5 Nano (batch)",
-    "created": 1754587402,
     "context": 400000
   },
   {
@@ -2490,12 +2460,6 @@
     "context": 131072
   },
   {
-    "id": "openai/o3-pro",
-    "name": "OpenAI: o3 Pro",
-    "created": 1749598352,
-    "context": 200000
-  },
-  {
     "id": "google/gemini-2.5-pro-preview",
     "name": "Google: Gemini 2.5 Pro Preview 06-05",
     "created": 1749137257,
@@ -2530,18 +2494,6 @@
     "name": "Qwen: Qwen3 32B",
     "created": 1745875945,
     "context": 131072
-  },
-  {
-    "id": "openai/o3:batch",
-    "name": "OpenAI: o3 (batch)",
-    "created": 1744823457,
-    "context": 200000
-  },
-  {
-    "id": "openai/o3",
-    "name": "OpenAI: o3",
-    "created": 1744823457,
-    "context": 200000
   },
   {
     "id": "openai/gpt-4.1:batch",

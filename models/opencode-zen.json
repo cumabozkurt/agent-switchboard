@@ -42,6 +42,12 @@
     "context": null
   },
   {
+    "id": "seedream-5.5",
+    "name": "Seedream 5.5",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "seedance-2.5-flash",
     "name": "Seedance 2.5 Flash",
     "created": 0,
@@ -428,12 +434,6 @@
   {
     "id": "gpt-5.1",
     "name": "GPT-5.1",
-    "created": 0,
-    "context": null
-  },
-  {
-    "id": "gpt-5-nano",
-    "name": "GPT-5 Nano",
     "created": 0,
     "context": null
   },
