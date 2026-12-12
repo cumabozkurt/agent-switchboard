@@ -60,12 +60,6 @@
     "context": null
   },
   {
-    "id": "seaglass-alpha-free",
-    "name": "Seaglass Alpha Free",
-    "created": 0,
-    "context": null
-  },
-  {
     "id": "qwen3.8-omni-flash",
     "name": "Qwen3.8 Omni Flash",
     "created": 0,
@@ -222,6 +216,12 @@
     "context": null
   },
   {
+    "id": "grok-voice-tts-1.0",
+    "name": "Grok Voice TTS 1.0",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "grok-voice-transcribe-2.0",
     "name": "Grok Voice Transcribe 2.0",
     "created": 0,
@@ -290,6 +290,12 @@
   {
     "id": "gpt-image-2.5-sunburst",
     "name": "GPT Image 2.5 Sunburst",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "gpt-6.3-astra",
+    "name": "GPT-6.3 Astra",
     "created": 0,
     "context": null
   },
