@@ -1,5 +1,17 @@
 [
   {
+    "id": "whisper-large-v3-turbo",
+    "name": "Whisper Large v3 Turbo",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "whisper-large-v3",
+    "name": "Whisper 3 Large",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "voyage-code-4",
     "name": "voyage-code-4",
     "created": 0,
@@ -8,6 +20,24 @@
   {
     "id": "voyage-4",
     "name": "voyage-4",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "voxtral-tts-3",
+    "name": "Voxtral TTS 3",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "voxtral-small-transcribe-3",
+    "name": "Voxtral Small Transcribe 3",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "voxtral-mini-transcribe-3",
+    "name": "Voxtral Mini Transcribe 3",
     "created": 0,
     "context": null
   },
@@ -38,6 +68,12 @@
   {
     "id": "subq-savant-1.4-free",
     "name": "SubQ Savant 1.4 Free",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "sonic-3",
+    "name": "Sonic 3",
     "created": 0,
     "context": null
   },
@@ -170,6 +206,12 @@
   {
     "id": "mimo-v2.6-flash-free",
     "name": "MiMo-V2.6-Flash Free",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "kokoro-82m",
+    "name": "Kokoro 82M",
     "created": 0,
     "context": null
   },
@@ -468,6 +510,12 @@
     "context": null
   },
   {
+    "id": "gemini-transcribe-1",
+    "name": "Gemini Transcribe 1",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "gemini-omni-1.2-flash",
     "name": "Gemini Omni 1.2 Flash",
     "created": 0,
@@ -524,6 +572,18 @@
   {
     "id": "gemini-4-argon",
     "name": "Gemini 4 Argon",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "gemini-3.8-flash-tts",
+    "name": "Gemini 3.8 Flash TTS",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "gemini-3.8-flash-lite-tts",
+    "name": "Gemini 3.8 Flash Lite TTS",
     "created": 0,
     "context": null
   },
