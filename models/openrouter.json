@@ -1,5 +1,11 @@
 [
   {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "created": 1797250980,
+    "context": 1048576
+  },
+  {
     "id": "openai/gpt-6.3-astra:batch",
     "name": "OpenAI: GPT-6.3 Astra (batch)",
     "created": 1796996550,
@@ -990,6 +996,12 @@
     "context": 8192
   },
   {
+    "id": "~z-ai/glm-latest:free",
+    "name": "Z.ai: GLM Latest (free)",
+    "created": 1787151053,
+    "context": 1048576
+  },
+  {
     "id": "~z-ai/glm-latest",
     "name": "Z.ai: GLM Latest",
     "created": 1787151053,
@@ -1000,6 +1012,12 @@
     "name": "Tencent: Hy-MT2-7B",
     "created": 1787148797,
     "context": 8192
+  },
+  {
+    "id": "z-ai/glm-5.3:free",
+    "name": "Z.ai: GLM 5.3 (free)",
+    "created": 1787086655,
+    "context": 1048576
   },
   {
     "id": "z-ai/glm-5.3:batch",
