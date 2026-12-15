@@ -625,19 +625,25 @@
   },
   {
     "id": "deepseek-v4.1-flash-ultra-fast",
-    "name": "DeepSeek V4.1 Flash Ultra Fast",
+    "name": "DeepSeek V4.1 Flash 1214 Ultra Fast",
     "created": 0,
     "context": null
   },
   {
     "id": "deepseek-v4.1-flash-free",
-    "name": "DeepSeek V4.1 Flash Free",
+    "name": "DeepSeek V4.1 Flash 1214 Free",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "deepseek-v4.1-flash-fast",
+    "name": "DeepSeek V4.1 Flash 1214 Fast",
     "created": 0,
     "context": null
   },
   {
     "id": "deepseek-v4.1-flash",
-    "name": "DeepSeek V4.1 Flash",
+    "name": "DeepSeek V4.1 Flash 1214",
     "created": 0,
     "context": null
   },

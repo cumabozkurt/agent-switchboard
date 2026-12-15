@@ -1,5 +1,29 @@
 [
   {
+    "id": "juice/juice-1",
+    "name": "MagicPath: Juice 1",
+    "created": 1797368414,
+    "context": 32000
+  },
+  {
+    "id": "qwen/qwen3.8-flash-next",
+    "name": "Qwen: Qwen3.8 Flash Next",
+    "created": 1797366751,
+    "context": 262144
+  },
+  {
+    "id": "scaledown/toolcall-fast:free",
+    "name": "ScaleDown: Toolcall Fast (free)",
+    "created": 1797356898,
+    "context": 100000
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "created": 1797250980,
+    "context": 1048576
+  },
+  {
     "id": "deepseek/deepseek-v4.1-flash-1214",
     "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "created": 1797250980,
@@ -838,12 +862,6 @@
     "name": "Sakana: Fugu Max",
     "created": 1789104771,
     "context": 1000000
-  },
-  {
-    "id": "inclusionai/ling-3.0-flash-vl",
-    "name": "inclusionAI: Ling 3.0 Flash VL",
-    "created": 1789056114,
-    "context": 131072
   },
   {
     "id": "deepseek/deepseek-v4.1-flash:batch",
