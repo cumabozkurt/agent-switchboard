@@ -1,5 +1,11 @@
 [
   {
+    "id": "google/lyria-4",
+    "name": "Google: Lyria 4",
+    "created": 1797376078,
+    "context": 1048576
+  },
+  {
     "id": "juice/juice-1",
     "name": "MagicPath: Juice 1",
     "created": 1797368414,
@@ -48,8 +54,8 @@
     "context": 131072
   },
   {
-    "id": "meta/muse-ember-1.1:free",
-    "name": "Meta: Muse Ember 1.1 (free)",
+    "id": "meta/muse-ember-1.1",
+    "name": "Meta: Muse Ember 1.1",
     "created": 1796741635,
     "context": 1048576
   },
