@@ -12,12 +12,6 @@
     "context": 32000
   },
   {
-    "id": "qwen/qwen3.8-flash-next",
-    "name": "Qwen: Qwen3.8 Flash Next",
-    "created": 1797366751,
-    "context": 262144
-  },
-  {
     "id": "scaledown/toolcall-fast:free",
     "name": "ScaleDown: Toolcall Fast (free)",
     "created": 1797356898,
