@@ -1,5 +1,17 @@
 [
   {
+    "id": "mistralai/mistral-5-nano",
+    "name": "Mistral: Mistral 5 Nano",
+    "created": 1797522689,
+    "context": 1048576
+  },
+  {
+    "id": "mistralai/mistral-5-flash",
+    "name": "Mistral: Mistral 5 Flash",
+    "created": 1797522689,
+    "context": 1048576
+  },
+  {
     "id": "google/lyria-4",
     "name": "Google: Lyria 4",
     "created": 1797376078,
@@ -16,6 +28,12 @@
     "name": "ScaleDown: Toolcall Fast (free)",
     "created": 1797356898,
     "context": 100000
+  },
+  {
+    "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "created": 1797250980,
+    "context": 1048576
   },
   {
     "id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -69,7 +87,7 @@
     "id": "minimax/minimax-m4",
     "name": "MiniMax: MiniMax M4",
     "created": 1796311489,
-    "context": 1000000
+    "context": 1048576
   },
   {
     "id": "~recursive/flint-latest:free",
@@ -912,12 +930,6 @@
     "context": 1000000
   },
   {
-    "id": "meta/muse-spark-1.3-contributor",
-    "name": "Meta: Muse Spark 1.3 Contributor",
-    "created": 1788381519,
-    "context": 1048576
-  },
-  {
     "id": "meta/muse-spark-1.3",
     "name": "Meta: Muse Spark 1.3",
     "created": 1788378359,
@@ -987,12 +999,6 @@
     "id": "z-ai/glm-5.3-flash",
     "name": "Z.ai: GLM 5.3 Flash",
     "created": 1787752741,
-    "context": 1048576
-  },
-  {
-    "id": "meta/muse-spark-1.2-contributor",
-    "name": "Meta: Muse Spark 1.2 Contributor",
-    "created": 1787336476,
     "context": 1048576
   },
   {
@@ -2476,12 +2482,6 @@
     "name": "Morph: Morph V3 Large",
     "created": 1751910858,
     "context": 262144
-  },
-  {
-    "id": "morph/morph-v3-fast:batch",
-    "name": "Morph: Morph V3 Fast (batch)",
-    "created": 1751910002,
-    "context": 81920
   },
   {
     "id": "morph/morph-v3-fast",
