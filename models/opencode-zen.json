@@ -180,6 +180,12 @@
     "context": null
   },
   {
+    "id": "muse-ember-1.1",
+    "name": "Muse Ember 1.1",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "muse-ember-1.0",
     "name": "Muse Ember 1.0",
     "created": 0,
@@ -228,6 +234,12 @@
     "context": null
   },
   {
+    "id": "kimi-k3.1-pro-fast",
+    "name": "Kimi K3.1 Pro Fast",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "kimi-k3.1-pro",
     "name": "Kimi K3.1 Pro",
     "created": 0,
@@ -236,6 +248,12 @@
   {
     "id": "kimi-k3",
     "name": "Kimi K3",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "jev-1.16",
+    "name": "Jev 1.16",
     "created": 0,
     "context": null
   },
@@ -516,6 +534,12 @@
     "context": null
   },
   {
+    "id": "glm-5.3-fast",
+    "name": "GLM-5.3 Fast",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "glm-5.3",
     "name": "GLM-5.3",
     "created": 0,
@@ -542,6 +566,12 @@
   {
     "id": "gemini-nano-banana-2.1",
     "name": "Nano Banana 2.1",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "gemini-helium",
+    "name": "Gemini Helium",
     "created": 0,
     "context": null
   },
