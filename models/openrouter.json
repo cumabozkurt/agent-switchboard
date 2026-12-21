@@ -372,6 +372,12 @@
     "context": 1048576
   },
   {
+    "id": "thinkingmachines/inkling-2-small:tee",
+    "name": "Thinking Machines: Inkling 2 Small (TEE)",
+    "created": 1794261847,
+    "context": 524288
+  },
+  {
     "id": "thinkingmachines/inkling-2-small",
     "name": "Thinking Machines: Inkling 2 Small",
     "created": 1794261847,

@@ -234,6 +234,30 @@
     "context": null
   },
   {
+    "id": "minimax-h3-video",
+    "name": "MiniMax H3",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "minimax-h3-lite",
+    "name": "MiniMax H3 Lite",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "minimax-h3-image",
+    "name": "MiniMax H3 Image",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "minimax-h3-highspeed",
+    "name": "MiniMax H3 Highspeed",
+    "created": 0,
+    "context": null
+  },
+  {
     "id": "mimo-v2.6-flash-free",
     "name": "MiMo-V2.6-Flash Free",
     "created": 0,
