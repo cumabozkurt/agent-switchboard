@@ -66,12 +66,6 @@
     "context": null
   },
   {
-    "id": "subq-savant-1.4-free",
-    "name": "SubQ Savant 1.4 Free",
-    "created": 0,
-    "context": null
-  },
-  {
     "id": "sonic-3",
     "name": "Sonic 3",
     "created": 0,
@@ -319,7 +313,7 @@
   },
   {
     "id": "hy4-flash-free",
-    "name": "Hy4 flash Free",
+    "name": "Hy4.1 flash Free",
     "created": 0,
     "context": null
   },

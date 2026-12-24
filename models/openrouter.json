@@ -1,5 +1,11 @@
 [
   {
+    "id": "tencent/hy4.1-flash",
+    "name": "Tencent: Hy4.1 flash",
+    "created": 1798084902,
+    "context": 1048576
+  },
+  {
     "id": "openai/gpt-6.2-cyber",
     "name": "OpenAI: GPT-6.2 Cyber",
     "created": 1797888342,
@@ -100,6 +106,12 @@
     "name": "MagicPath: Juice 1",
     "created": 1797368414,
     "context": 32000
+  },
+  {
+    "id": "scaledown/toolcall-fast",
+    "name": "ScaleDown: Toolcall Fast",
+    "created": 1797356898,
+    "context": 100000
   },
   {
     "id": "deepseek/deepseek-v4.1-flash-1214:tee",

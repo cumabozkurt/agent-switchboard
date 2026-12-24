@@ -6,8 +6,14 @@
     "context": null
   },
   {
-    "id": "subq-savant-1.4-free",
-    "name": "SubQ Savant 1.4 Free",
+    "id": "subq-savant-1.5",
+    "name": "SubQ Savant 1.5",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "subq-savant-1.4",
+    "name": "SubQ Savant 1.4",
     "created": 0,
     "context": null
   },
@@ -133,7 +139,7 @@
   },
   {
     "id": "hy4-flash",
-    "name": "Hy4 flash",
+    "name": "Hy4.1 flash",
     "created": 0,
     "context": null
   },
