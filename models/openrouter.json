@@ -1,5 +1,17 @@
 [
   {
+    "id": "moonshotai/kimi-k3.2-flash",
+    "name": "MoonshotAI: Kimi K3.2 Flash",
+    "created": 1798207066,
+    "context": 1048576
+  },
+  {
+    "id": "tencent/hy4.1-flash:tee",
+    "name": "Tencent: Hy4.1 flash (TEE)",
+    "created": 1798084902,
+    "context": 1048576
+  },
+  {
     "id": "tencent/hy4.1-flash",
     "name": "Tencent: Hy4.1 flash",
     "created": 1798084902,
