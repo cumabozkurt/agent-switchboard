@@ -66,6 +66,12 @@
     "context": 1048576
   },
   {
+    "id": "meta/muse-glimmer-1.5:tee",
+    "name": "Meta: Muse Glimmer 1.5 (TEE)",
+    "created": 1797630757,
+    "context": 1048576
+  },
+  {
     "id": "meta/muse-glimmer-1.5",
     "name": "Meta: Muse Glimmer 1.5",
     "created": 1797630757,
@@ -1380,12 +1386,6 @@
     "context": 2000000
   },
   {
-    "id": "moonshotai/kimi-k3:tee",
-    "name": "MoonshotAI: Kimi K3 (TEE)",
-    "created": 1784215858,
-    "context": 1048576
-  },
-  {
     "id": "moonshotai/kimi-k3:batch",
     "name": "MoonshotAI: Kimi K3 (batch)",
     "created": 1784215858,
@@ -1719,12 +1719,6 @@
     "id": "~google/gemini-pro-latest",
     "name": "Google: Gemini Pro Latest",
     "created": 1777318451,
-    "context": 1048576
-  },
-  {
-    "id": "~moonshotai/kimi-latest:tee",
-    "name": "MoonshotAI: Kimi Latest (TEE)",
-    "created": 1777318428,
     "context": 1048576
   },
   {
@@ -2148,6 +2142,12 @@
     "context": 1000000
   },
   {
+    "id": "qwen/qwen3-coder-next:tee",
+    "name": "Qwen: Qwen3 Coder Next (TEE)",
+    "created": 1770164101,
+    "context": 262144
+  },
+  {
     "id": "qwen/qwen3-coder-next",
     "name": "Qwen: Qwen3 Coder Next",
     "created": 1770164101,
@@ -2310,6 +2310,12 @@
     "context": 262144
   },
   {
+    "id": "deepseek/deepseek-v3.2:tee",
+    "name": "DeepSeek: DeepSeek V3.2 (TEE)",
+    "created": 1764594642,
+    "context": 163840
+  },
+  {
     "id": "deepseek/deepseek-v3.2",
     "name": "DeepSeek: DeepSeek V3.2",
     "created": 1764594642,
@@ -2400,6 +2406,12 @@
     "context": 32768
   },
   {
+    "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+    "created": 1759794476,
+    "context": 262144
+  },
+  {
     "id": "qwen/qwen3-vl-30b-a3b-instruct",
     "name": "Qwen: Qwen3 VL 30B A3B Instruct",
     "created": 1759794476,
@@ -2484,6 +2496,12 @@
     "context": 400000
   },
   {
+    "id": "openai/gpt-oss-120b:tee",
+    "name": "OpenAI: gpt-oss-120b (TEE)",
+    "created": 1754414231,
+    "context": 131072
+  },
+  {
     "id": "openai/gpt-oss-120b:batch",
     "name": "OpenAI: gpt-oss-120b (batch)",
     "created": 1754414231,
@@ -2535,6 +2553,12 @@
     "id": "qwen/qwen3-coder-30b-a3b-instruct",
     "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
     "created": 1753972379,
+    "context": 262144
+  },
+  {
+    "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+    "created": 1753806965,
     "context": 262144
   },
   {
@@ -2889,6 +2913,12 @@
     "id": "meta-llama/llama-3.1-8b-instruct",
     "name": "Meta: Llama 3.1 8B Instruct",
     "created": 1721692800,
+    "context": 131072
+  },
+  {
+    "id": "mistralai/mistral-nemo:tee",
+    "name": "Mistral: Mistral Nemo (TEE)",
+    "created": 1721347200,
     "context": 131072
   },
   {
