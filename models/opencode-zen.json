@@ -264,12 +264,6 @@
     "context": null
   },
   {
-    "id": "kimi-k3.1-pro-fast",
-    "name": "Kimi K3.1 Pro Fast",
-    "created": 0,
-    "context": null
-  },
-  {
     "id": "kimi-k3.1-pro",
     "name": "Kimi K3.1 Pro",
     "created": 0,
@@ -570,12 +564,6 @@
     "context": null
   },
   {
-    "id": "glm-5.3-fast",
-    "name": "GLM-5.3 Fast",
-    "created": 0,
-    "context": null
-  },
-  {
     "id": "glm-5.3",
     "name": "GLM-5.3",
     "created": 0,
@@ -734,6 +722,12 @@
   {
     "id": "deepseek-v4-pro",
     "name": "DeepSeek V4 Pro",
+    "created": 0,
+    "context": null
+  },
+  {
+    "id": "crux-alpha-free",
+    "name": "Crux-Alpha Free",
     "created": 0,
     "context": null
   },
